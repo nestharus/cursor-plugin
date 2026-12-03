@@ -69,6 +69,7 @@ Choose the right tool based on the question:
 | `prs_per_engineer` | PRs per person |
 | `pr_cycle_time` | Open to merge duration |
 | `pr_merge_time` | Approval to merge duration |
+| `pr_deploy_lead_time` | Merge to deploy duration |
 
 ### Code review
 | Metric type | What it measures |
@@ -79,11 +80,13 @@ Choose the right tool based on the question:
 | `review_cycles` | Rounds of review before merge |
 | `pr_review_rate` | Percentage of PRs that received review |
 | `comment_resolution` | Comment resolution details |
+| `comment_resolution_rate` | Percentage of comments resolved |
 
 ### Task delivery
 | Metric type | What it measures |
 |---|---|
 | `tasks` | Tasks completed |
+| `task_count` | Total task count |
 | `points` | Story points delivered |
 | `points_per_engineer` | Points per person |
 | `task_lead_time` | Creation to completion duration |
