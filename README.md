@@ -28,12 +28,10 @@ A purpose-built agent persona that thinks like an engineering leader — it lead
 ## Setup
 
 1. **Install the plugin** from the [Cursor Marketplace](https://cursor.com/marketplace)
-2. **Add your API key** in Cursor Settings:
-   - Open Cursor Settings (`Cmd+Shift+J`)
-   - Go to **Tools & MCP**
-   - Find the **weave** server and click the edit (pencil) icon
-   - Replace `YOUR_WEAVE_API_KEY` with your actual key (e.g., `wkey_abc123...`)
-   - Restart Cursor for the change to take effect
+2. **Set your API key** in the environment used to launch Cursor:
+   - Set `WEAVE_API_KEY` to your API key using your operating system or shell environment settings.
+   - Restart Cursor from that environment. The MCP configuration reads the value from `${env:WEAVE_API_KEY}`.
+   - Keep the API key out of configuration files and source control.
 3. **Start asking questions** in Cursor chat:
    - "What's our PR cycle time this month?"
    - "Compare code output across teams for Q1"
