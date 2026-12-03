@@ -1,6 +1,6 @@
 ---
 description: Guidelines for using Weave engineering analytics MCP tools effectively
-alwaysApply: true
+alwaysApply: false
 ---
 
 # Weave Engineering Analytics
@@ -26,36 +26,47 @@ List teams with their names and IDs. Call this first when you need to filter met
 Key metrics available (use exact values for `metric_type`):
 
 **Code velocity:**
-- `code_output` — Weighted code output score
+- `code_output` — Weighted productivity score
+- `code_output_per_engineer` — Per-person output
 - `code_loc` — Lines of code changed
 - `prs` — Pull requests merged
-- `pr_cycle_time` — Time from PR open to merge
-- `pr_merge_time` — Time from approval to merge
+- `prs_per_engineer` — PRs per person
+- `pr_cycle_time` — Open to merge duration
+- `pr_merge_time` — Approval to merge duration
+- `pr_deploy_lead_time` — Merge to deploy duration
 
 **Code review:**
-- `code_reviews` — Number of code reviews
+- `code_reviews` — Reviews performed
 - `code_review_turnaround` — Time to first review
-- `code_review_quality` — Review quality score
-- `review_cycles` — Rounds of review before merge
-- `pr_review_rate` — Percentage of PRs reviewed
+- `code_review_quality` — Review thoroughness score
+- `review_cycles` — Review rounds before merge
+- `pr_review_rate` — % of PRs reviewed
+- `comment_resolution` — Comment resolution details
+- `comment_resolution_rate` — Resolution rate
 
 **Task delivery:**
 - `tasks` — Tasks completed
+- `task_count` — Total task count
 - `points` — Story points delivered
-- `task_lead_time` — Time from task creation to completion
-- `task_delivery` — Task delivery rate
+- `points_per_engineer` — Points per person
+- `task_lead_time` — Creation to completion
+- `task_delivery` — Delivery rate
+- `bug_tasks` — Bug tasks
 
 **AI code:**
 - `ai_code_loc` — AI-assisted lines of code
-- `ai_code_percentage` — Percentage of code written with AI
-- `ai_output_percentage` — AI contribution to code output
-- `ai_efficiency_index` — Composite AI efficiency score (volume, usage, cost, churn)
+- `ai_code_percentage` — % of code written with AI
+- `ai_output_percentage` — AI share of code output
+- `ai_efficiency_index` — Composite score (volume, usage, cost, churn)
+- `output_per_ai_dollar` — Output per AI dollar
+- `tool_costs` — AI tool costs
 
 **Quality:**
 - `bugs_introduced` — Bugs introduced
 - `bug_ratio` — Bug-to-feature ratio
-- `revert_prs` — Reverted pull requests
-- `code_turnover` — Code churn rate
+- `revert_prs` — Reverted PRs
+- `code_turnover` — Code churn
+- `innovation_ratio` — Feature vs maintenance ratio
 
 ## Best practices
 
